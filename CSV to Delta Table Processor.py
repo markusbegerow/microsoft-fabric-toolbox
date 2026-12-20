@@ -1,6 +1,11 @@
 #!/usr/bin/env python
 # coding: utf-8
 
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2024-2026 Markus Begerow
+# Website: https://www.markus-begerow.de/
+# License: https://github.com/markusbegerow/microsoft-fabric-toolbox/blob/main/LICENSE
+
 # ## Markus_CSV_READER
 # 
 # New notebook
