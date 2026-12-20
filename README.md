@@ -15,3 +15,15 @@ This project provides a streamlined solution for processing CSV files in a direc
 
 - **Microsoft Fabric Environment:** Ensure you have access to a Microsoft Fabric environment with Spark capabilities.
 - **PySpark:** Ensure PySpark is installed in your environment.
+
+## License
+
+This project is licensed under the MIT License.
+
+Copyright © 2024-2026 Markus Begerow.
+
+See the [LICENSE](LICENSE) file for details.
+
+## Author
+
+[Markus Begerow](https://www.markus-begerow.de/)
